@@ -1,7 +1,7 @@
 ---
 name: avto-commitment-tracker
 description: "Проследить путь каждого обещания от подтверждения до приёмки результата."
-license: "AutoStudio.io | AS45-7FC667F79DE3FFB7F818 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-7FC667F79DE3FFB7F818 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Диспетчер обязательств
 Проследить путь каждого обещания от подтверждения до приёмки результата.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-7FC667F79DE3FFB7F818 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-7FC667F79DE3FFB7F818 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
